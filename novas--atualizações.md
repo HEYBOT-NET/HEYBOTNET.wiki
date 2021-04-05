@@ -1,8 +1,9 @@
 MEGA
 
-https://mega.nz/file/cBkC0RbT#Z0kZyBsKPlv8krxkpBJKYGhT3stjw0g_nQ4De3K0zAM
+https://mega.nz/file/0A12lZ6T#afdLGfHgHjzZaqkxli7u8ne07UzglNU9rMyQbiZ8_-o
+
 FILEBIN
 
-https://filebin.net/ylucn23vphqdlumd/HEYBOT_ACTIVE.zip?t=i9t4muye
+https://filebin.net/ylucn23vphqdlumd/HEYBOT_ACTIVE.zip?t=cqjkbm0b
 
 ATUALIZE A REDE PARA BOM NAVEGAMENTO .
