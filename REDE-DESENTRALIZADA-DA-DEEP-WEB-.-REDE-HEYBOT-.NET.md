@@ -19,11 +19,11 @@ DOWNLOADS
 
 FILE BIN
 
-https://filebin.net/7acxzf21sff5dnuj/HEYBOT_ACTIVE.zip?t=a2p5z16e
+https://filebin.net/ylucn23vphqdlumd/HEYBOT_ACTIVE.zip?t=i9t4muye
 
 MEGA FILE
 
-https://mega.nz/file/cUkmkTSJ#tS9tZoAoT9qt_qxPyfDBrUhBkTwvONVPz17HkjFEnVs
+https://mega.nz/file/cBkC0RbT#Z0kZyBsKPlv8krxkpBJKYGhT3stjw0g_nQ4De3K0zAM
 
 ARQUIVO ZIP PARA WINDOWS E ANDROID
 
