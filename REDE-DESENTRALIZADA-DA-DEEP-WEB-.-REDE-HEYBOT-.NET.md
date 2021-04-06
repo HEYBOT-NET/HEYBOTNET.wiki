@@ -19,7 +19,7 @@ DOWNLOADS
 
 FILE BIN
 
-https://filebin.net/bybvg324qho1sbbv/HEYBOT_ACTIVE.zip?t=6g8qlufp
+https://filebin.net/bybvg324qho1sbbv/HEYBOT_ACTIVE.zip?t=8yq05pla
 
 MEGA FILE
 
